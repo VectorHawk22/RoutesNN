@@ -146,7 +146,7 @@ function renderSights(sights) {
 
   const items = String(sights || '')
     .split(/,\s*/)
-    .map(item => item.trim())
+    .map(item => item.trim().replace(/\.+$/, ''))
     .filter(Boolean);
 
   if (!items.length) {
